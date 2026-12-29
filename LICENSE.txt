@@ -1,0 +1,59 @@
+All dictionaries here are offered under the Creative Commons Attribution-ShareAlike 4.0 International licence
+(https://creativecommons.org/licenses/by-sa/4.0/). Each says on the back of its title page where its text is from.
+
+
+w-*   The English Wiktionary, https://en.wiktionary.org, as it stood on 1 October 2026
+      The text is the work of Wiktionary's contributors; who they are is told in the history of each word's page. CC BY-SA 4.0.
+      Read out of Wiktionary with Wiktextract: Tatu Ylonen, "Wiktextract: Wiktionary as Machine-Readable Structured Data",
+      Proceedings of the 13th Conference on Language Resources and Evaluation (LREC), pp. 1317-1325, Marseille, 20-25 June 2022;
+      data from https://kaikki.org.
+      Changed: words that are only forms or other spellings of another have no article of their own; grammar and labels are
+      shortened; quotations, translations and lists of derived words were left out. Neither Wiktionary nor its contributors are
+      answerable for these editions.
+
+lsj   The Liddell-Scott-Jones
+
+      lsj/1.pdf
+      Henry George Liddell, Robert Scott, A Greek-English Lexicon, revised by Sir Henry Stuart Jones (1940).
+      The text was made digital by the Perseus Digital Library, Tufts University (Gregory R. Crane, editor-in-chief;
+      with support from the National Endowment for the Humanities), and corrected by Helma Dik for Logeion, the
+      University of Chicago: github.com/helmadik/LSJLogeion, December 2026; the general list of abbreviations from
+      github.com/PerseusDL/lexica. Creative Commons Attribution-ShareAlike 4.0 International
+      (creativecommons.org/licenses/by-sa/4.0). Set anew for Folio (tools/dict); what was changed is told on the
+      back of its title page. It is offered under the same licence.
+
+      lsj/words.bin
+      Which entry a form belongs to, made (tools/dict/forms.py, pack.mjs) from the lexicon itself, from
+      - the Ancient Greek Dependency Treebank of the Perseus Digital Library, github.com/PerseusDL/treebank_data
+        (v2.1, Greek), Creative Commons Attribution-ShareAlike 3.0 United States;
+      - the list of forms of the Classical Language Toolkit, github.com/cltk/grc_models_cltk, MIT License,
+        Copyright (c) 2014 Classical Language Toolkit (below).
+      Offered under Creative Commons Attribution-ShareAlike 4.0 International.
+
+Typefaces in the PDFs, all under the SIL Open Font License 1.1 (https://openfontlicense.org): Source Serif 4 (Adobe; changed, as
+"Folio Diction"), Noto Serif, Noto Sans and Noto Serif CJK (The Noto Project Authors, Adobe), Old Standard (Alexey Kryukov), and
+Folio Porson, made from GFS Porson (Greek Font Society). A few signs are from DejaVu Sans (Bitstream Vera licence, public domain).
+
+------------------------------------------------------------------------------------------------------------------------
+The MIT License (MIT)
+
+Copyright (c) 2014 Classical Language Toolkit
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
